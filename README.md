@@ -9,7 +9,7 @@ An original, responsive folio UI with polished interactions and reduced-motion s
 
 ## Run
 
-Requires Node.js 22.12+ and npm.
+Requires Node.js 24+ and npm.
 
 ```sh
 npm install
@@ -46,3 +46,7 @@ Next.js and React + Vite, TypeScript, React 19. Other frameworks are not yet imp
 ## License
 
 Source: MIT. See [ASSETS.md](ASSETS.md) for the separate photograph license and provenance.
+
+## Complete-page edition (v0.2.0)
+
+See [production setup](PRODUCTION.md), [account adapter contract](ACCOUNT-ADAPTER.md), and [route manifest](template.manifest.json). The UI now includes clean routes, complete account/auth/policy/help pages, page metadata, social previews and agent discovery documents. Public deployments remain in demo mode.

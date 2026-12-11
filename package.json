@@ -1,6 +1,6 @@
 {
   "name": "uivaro-folio",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "workspaces": [
     "apps/*"
@@ -9,9 +9,10 @@
     "dev": "npm run dev --workspace apps/react-vite",
     "dev:next": "npm run dev --workspace apps/nextjs",
     "build": "npm run build --workspaces",
-    "typecheck": "npm run typecheck --workspaces"
+    "typecheck": "npm run typecheck --workspaces",
+    "test": "node --test tests/*.test.mjs"
   },
   "engines": {
-    "node": ">=22.12.0"
+    "node": ">=24.0.0"
   }
 }
