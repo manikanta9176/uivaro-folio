@@ -152,6 +152,11 @@
       "path": "/work/elsewhere",
       "title": "Elsewhere",
       "group": "business"
+    },
+    {
+      "path": "/components",
+      "title": "Component reference",
+      "group": "public"
     }
   ]
 }

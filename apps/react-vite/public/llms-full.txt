@@ -42,3 +42,4 @@ Start with AGENTS.md and template.manifest.json. Never place credentials in publ
 - /work/higher: Higher
 - /work/quiet: Quiet
 - /work/elsewhere: Elsewhere
+- /components: Component reference

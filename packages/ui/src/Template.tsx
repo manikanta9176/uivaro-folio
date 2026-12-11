@@ -1,94 +1,12 @@
 "use client";
 import { routeHref } from "./shared";
-import { useState, useRef } from "react";
-import { useScroll, useTransform } from "motion/react";
-import {
-  Shell,
-  Header,
-  Footer,
-  Photo,
-  Reveal,
-  PageTitle,
-  ContactForm,
-  Icon,
-  useRoute,
-  motion,
-  useReducedMotion,
-} from "./shared";
+import { useState } from "react";
+import { Shell, Header, Footer, Photo, Reveal, PageTitle, ContactForm, Icon, useRoute } from "./shared";
 import "./styles.css";
-const works = [
-  {
-    id: "stillwater",
-    title: "Where the water rests",
-    image: "lake",
-    location: "The Dolomites",
-    category: "Landscape",
-    year: "2026",
-  },
-  {
-    id: "higher",
-    title: "A little closer to the sky",
-    image: "mountain",
-    location: "Alpine studies",
-    category: "Landscape",
-    year: "2026",
-  },
-  {
-    id: "quiet",
-    title: "The quiet between",
-    image: "forest",
-    location: "Woodland notes",
-    category: "Nature",
-    year: "2025",
-  },
-  {
-    id: "elsewhere",
-    title: "A place to begin again",
-    image: "alpine",
-    location: "Mountain journals",
-    category: "Travel",
-    year: "2025",
-  },
-];
-const links = [
-  { title: "Selected work", route: "work" },
-  { title: "About", route: "about" },
-  { title: "Journal", route: "journal" },
-  { title: "Contact", route: "contact" },
-];
-function Film({ base }: { base: string }) {
-  const ref = useRef<HTMLDivElement>(null);
-  const reduced = useReducedMotion();
-  const { scrollYProgress } = useScroll({
-    target: ref,
-    offset: ["start start", "end end"],
-  });
-  const scale = useTransform(scrollYProgress, [0, 1], [0.68, 1.12]);
-  const y = useTransform(scrollYProgress, [0, 1], [60, -30]);
-  const opacity = useTransform(
-    scrollYProgress,
-    [0, 0.35, 0.75, 1],
-    [0, 1, 1, 0],
-  );
-  return (
-    <section className="fo-film" ref={ref}>
-      <div className="fo-film-pin">
-        <motion.div
-          className="fo-film-image"
-          style={reduced ? {} : { scale, y }}
-        >
-          <Photo
-            src={`${base}/forest.jpg`}
-            alt="Sunlight moving through a deep green forest"
-          />
-        </motion.div>
-        <motion.h2 style={reduced ? {} : { opacity }}>
-          Look a little longer.
-        </motion.h2>
-      </div>
-    </section>
-  );
-}
+import { works } from "./data/works";
+import { links } from "./data/links";
+import { Film } from "./components/sections/Film";
+
 export default function Folio({
   assetBase = "/uivaro/folio",
 }: {
