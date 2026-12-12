@@ -2,7 +2,7 @@
   "id": "folio",
   "name": "Folio",
   "tagline": "Somewhere worth slowing down",
-  "description": "Folio is a complete, responsive Uivaro UI template with account, authentication, security and policy pages. Available for Next.js and React + Vite.",
+  "description": "A photography-led portfolio with immersive landscape transitions, filtered collections and field notes.",
   "url": "https://uivaro-folio.vercel.app",
   "repository": "https://github.com/manikanta9176/uivaro-folio",
   "supportUrl": "https://github.com/manikanta9176/uivaro-folio/issues",

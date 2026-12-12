@@ -1,6 +1,6 @@
 # Folio
 
-> Folio is a complete, responsive Uivaro UI template with account, authentication, security and policy pages. Available for Next.js and React + Vite.
+> A photography-led portfolio with immersive landscape transitions, filtered collections and field notes.
 
 Mode: public demo; no real account or infrastructure operations
 
